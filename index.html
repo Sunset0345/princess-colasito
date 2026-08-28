@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Princess Allen F. Colasito | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --background: #0b0810;
+      --background-soft: #120d18;
+      --card: #18111f;
+      --card-hover: #21152a;
+
+      --text: #f5edf7;
+      --text-soft: #b7a8bc;
+
+      --accent: #f2a6c8;
+      --accent-soft: #c084fc;
+      --border: #3a2944;
+
+      --max-width: 1150px;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      transition: 0.25s ease;
+    }
+
+    /* =========================
+       NAVIGATION
+    ========================= */
+
+    nav {
+      width: 100%;
+      padding: 18px 8%;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+
+      background: rgba(11, 8, 16, 0.92);
+      backdrop-filter: blur(12px);
+
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav .logo {
+      color: white;
+      font-size: 1.2rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: var(--text-soft);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+
+      padding: 90px 10%;
+
+      background:
+        radial-gradient(
+          circle at 75% 30%,
+          rgba(242, 166, 200, 0.12),
+          transparent 35%
+        ),
+        radial-gradient(
+          circle at 15% 80%,
+          rgba(192, 132, 252, 0.07),
+          transparent 30%
+        ),
+        var(--background);
+    }
+
+    .hero-content {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: auto;
+    }
+
+    .small-label {
+      display: inline-block;
+      color: var(--accent);
+      font-family: monospace;
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(3.2rem, 8vw, 6.5rem);
+      line-height: 1;
+      letter-spacing: -4px;
+      margin-bottom: 22px;
+      max-width: 900px;
+    }
+
+    .highlight {
+      color: var(--accent);
+      text-shadow: 0 0 24px rgba(242, 166, 200, 0.12);
+    }
+
+    .hero h2 {
+      color: var(--text-soft);
+      font-weight: normal;
+      font-size: clamp(1.1rem, 2vw, 1.5rem);
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      color: var(--text-soft);
+      max-width: 750px;
+      font-size: 1.05rem;
+      margin-bottom: 18px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+
+      border: 1px solid var(--accent);
+      border-radius: 7px;
+
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: var(--accent);
+      color: #160b12;
+      transform: translateY(-2px);
+    }
+
+    .button-secondary {
+      border-color: var(--border);
+      color: var(--text-soft);
+    }
+
+    .button-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: transparent;
+    }
+
+    /* =========================
+       GENERAL SECTION
+    ========================= */
+
+    section {
+      padding: 90px 10%;
+    }
+
+    .section-container {
+      max-width: var(--max-width);
+      margin: auto;
+    }
+
+    .section-label {
+      color: var(--accent);
+      font-family: monospace;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+
+    section h2 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 15px;
+    }
+
+    .section-intro {
+      color: var(--text-soft);
+      max-width: 800px;
+      margin-bottom: 40px;
+    }
+
+    /* =========================
+       ABOUT
+    ========================= */
+
+    .about {
+      background: var(--background-soft);
+    }
+
+    .about-content {
+      max-width: 900px;
+    }
+
+    .about p {
+      color: var(--text-soft);
+      margin-bottom: 18px;
+      font-size: 1.02rem;
+    }
+
+    .about strong {
+      color: var(--text);
+    }
+
+    /* =========================
+       MINDSET
+    ========================= */
+
+    .mindset {
+      background: var(--background);
+    }
+
+    .mindset-box {
+      padding: 35px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--card);
+      max-width: 900px;
+    }
+
+    .mindset-box blockquote {
+      font-size: clamp(1.3rem, 3vw, 2rem);
+      line-height: 1.5;
+      color: var(--text);
+      margin-bottom: 20px;
+    }
+
+    .mindset-box p {
+      color: var(--text-soft);
+    }
+
+    /* =========================
+       SKILLS
+    ========================= */
+
+    .skills {
+      background: var(--background-soft);
+    }
+
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      background: var(--card-hover);
+      border-color: var(--accent-soft);
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: white;
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: var(--text-soft);
+      font-size: 0.95rem;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 5px 10px;
+
+      font-family: monospace;
+      font-size: 0.72rem;
+
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+    }
+
+    /* =========================
+       MEDBOT
+    ========================= */
+
+    .project {
+      background: var(--background);
+    }
+
+    .project-box {
+      max-width: 950px;
+      background: var(--card);
+
+      border: 1px solid var(--border);
+      border-radius: 18px;
+
+      padding: 38px;
+    }
+
+    .project-tag {
+      color: var(--accent);
+      font-family: monospace;
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+    }
+
+    .project-box h3 {
+      font-size: 2rem;
+      margin-bottom: 18px;
+    }
+
+    .project-box p {
+      color: var(--text-soft);
+      margin-bottom: 17px;
+    }
+
+    .project-box ul {
+      margin: 20px 0 20px 20px;
+    }
+
+    .project-box li {
+      color: var(--text-soft);
+      margin-bottom: 9px;
+    }
+
+    .project-box li::marker {
+      color: var(--accent);
+    }
+
+    /* =========================
+       LEARNING
+    ========================= */
+
+    .learning {
+      background: var(--background-soft);
+    }
+
+    .learning-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .learning-item {
+      background: var(--card);
+      padding: 24px;
+
+      border-left: 2px solid var(--accent);
+      border-radius: 4px 10px 10px 4px;
+    }
+
+    .learning-item span {
+      font-family: monospace;
+      color: var(--accent);
+      font-size: 0.8rem;
+    }
+
+    .learning-item h3 {
+      margin: 6px 0 8px;
+    }
+
+    .learning-item p {
+      color: var(--text-soft);
+      font-size: 0.95rem;
+    }
+
+    /* =========================
+       HOW I LEARN
+    ========================= */
+
+    .approach {
+      background: var(--background);
+    }
+
+    .approach-list {
+      display: grid;
+      gap: 15px;
+      max-width: 900px;
+    }
+
+    .approach-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+
+      background: var(--card);
+      border: 1px solid var(--border);
+
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .approach-number {
+      color: var(--accent);
+      font-family: monospace;
+      font-weight: bold;
+      min-width: 30px;
+    }
+
+    .approach-item h3 {
+      margin-bottom: 4px;
+    }
+
+    .approach-item p {
+      color: var(--text-soft);
+    }
+
+    /* =========================
+       CONTACT
+    ========================= */
+
+    .contact {
+      background: #08060c;
+    }
+
+    .contact-box {
+      max-width: 800px;
+    }
+
+    .contact-box > p {
+      color: var(--text-soft);
+      margin-bottom: 30px;
+    }
+
+    .contact-item {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-item span {
+      display: block;
+      color: var(--text-soft);
+      font-size: 0.8rem;
+      font-family: monospace;
+    }
+
+    .contact-item a {
+      color: var(--text);
+      font-size: 1.05rem;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      color: var(--accent);
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+      background: #08060c;
+      border-top: 1px solid var(--border);
+
+      color: #65717c;
+
+      text-align: center;
+      padding: 25px;
+
+      font-size: 0.85rem;
+    }
+
+    /* =========================
+       MOBILE
+    ========================= */
+
+    @media (max-width: 760px) {
+      nav {
+        padding: 16px 6%;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        min-height: 88vh;
+        padding: 70px 7%;
+      }
+
+      .hero h1 {
+        letter-spacing: -2px;
+      }
+
+      section {
+        padding: 70px 7%;
+      }
+
+      .project-box,
+      .mindset-box {
+        padding: 25px;
+      }
+    }
+  
+    /* =========================
+       ENHANCED VISUALS
+    ========================= */
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(242,166,200,0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(192,132,252,0.018) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,.7), transparent 78%);
+      z-index: -3;
+    }
+
+    nav {
+      backdrop-filter: blur(16px);
+    }
+
+    .hero {
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 999px;
+      pointer-events: none;
+      opacity: .65;
+    }
+
+    .hero::before {
+      width: 430px;
+      height: 430px;
+      right: -140px;
+      top: 70px;
+      border: 1px solid rgba(242, 166, 200, 0.16);
+      box-shadow:
+        0 0 0 46px rgba(242, 166, 200, 0.024),
+        0 0 0 92px rgba(192, 132, 252, 0.018);
+      animation: slowFloat 9s ease-in-out infinite;
+    }
+
+    .hero::after {
+      width: 220px;
+      height: 220px;
+      left: -70px;
+      bottom: 55px;
+      border: 1px solid rgba(192, 132, 252, 0.15);
+      animation: slowFloat 11s ease-in-out infinite reverse;
+    }
+
+    .hero-content,
+    .section-container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .small-label {
+      border: 1px solid rgba(242,166,200,.24);
+      background: rgba(242,166,200,.06);
+      padding: 7px 11px;
+      border-radius: 999px;
+    }
+
+    .card,
+    .learning-item,
+    .approach-item,
+    .project-box {
+      transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease, background .28s ease;
+    }
+
+    .card:hover,
+    .learning-item:hover {
+      transform: translateY(-6px);
+      border-color: rgba(242,166,200,.38);
+      box-shadow: 0 16px 36px rgba(0,0,0,.23);
+    }
+
+    .project-stack {
+      display: grid;
+      gap: 28px;
+    }
+
+    .project-role {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 22px;
+    }
+
+    .pill {
+      font-family: monospace;
+      font-size: .74rem;
+      color: #ffe4f0;
+      border: 1px solid rgba(242,166,200,.22);
+      background: rgba(242,166,200,.055);
+      border-radius: 999px;
+      padding: 6px 10px;
+    }
+
+    .project-note {
+      margin-top: 20px;
+      padding: 15px 17px;
+      border-left: 2px solid var(--accent);
+      background: rgba(255,255,255,.018);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .outcome-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      max-width: 900px;
+      margin-top: 18px;
+    }
+
+    .outcome {
+      border-radius: 18px;
+      padding: 24px;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .outcome h3 {
+      margin-bottom: 8px;
+    }
+
+    .outcome p,
+    .loop-note {
+      color: var(--text-soft);
+    }
+
+    .outcome-success {
+      border-color: rgba(242,166,200,.28);
+    }
+
+    .outcome-adapt {
+      border-color: rgba(192,132,252,.24);
+    }
+
+    .loop-note {
+      max-width: 900px;
+      margin-top: 16px;
+      border: 1px dashed rgba(242,166,200,.24);
+      padding: 16px 18px;
+      border-radius: 10px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .72s ease, transform .72s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes slowFloat {
+      0%, 100% { transform: translateY(0) translateX(0); }
+      50% { transform: translateY(-18px) translateX(-8px); }
+    }
+
+    @media (max-width: 860px) {
+      .outcome-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-box ul {
+        columns: 1;
+      }
+    }
+
+    @media (min-width: 861px) {
+      .project-box ul {
+        columns: 2;
+        column-gap: 42px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       NAVIGATION
+  ========================== -->
+
+  <nav>
+    <a href="#home" class="logo">
+      Princess<span>.</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#learning">Learning</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+
+  <!-- =========================
+       HERO
+  ========================== -->
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+
+      <span class="small-label">
+        // learning • building • adapting • evolving
+      </span>
+
+      <h1>
+        Hi, I'm <span class="highlight">Princess Allen F. Colasito.</span>
+      </h1>
+
+      <h2>
+        BSIT Student • Assistant Programmer • Prototype Builder
+      </h2>
+
+      <p>
+        I'm still a beginner in many areas of IT, and I don't pretend to know the advanced side of every technology I use.
+        What I do have is a growing understanding of the basics and a willingness to keep learning through real problems, projects, research, and practice.
+      </p>
+
+      <p>
+        I like figuring out how
+        <span class="highlight">
+          software, hardware, databases, interfaces, and systems connect
+        </span>
+        and how those pieces can work together in a complete system.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#about" class="button">
+          See How I Learn →
+        </a>
+
+        <a href="#projects" class="button button-secondary">
+          View My Projects
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       ABOUT
+  ========================== -->
+
+  <section class="about" id="about">
+    <div class="section-container">
+
+      <p class="section-label">// about_me</p>
+
+      <h2>Still Learning. Still Building.</h2>
+
+      <div class="about-content">
+
+        <p>
+          I'm currently studying
+          <strong>Bachelor of Science in Information Technology.</strong>
+          I consider myself a beginner who is still growing. I understand the fundamentals
+          of several technologies, but I am still learning the deeper and more advanced parts.
+        </p>
+
+        <p>
+          Most of my practical experience comes from university activities, hands-on troubleshooting,
+          and larger projects such as <strong>MedBot</strong>. These have allowed me to work with
+          web development, databases, Git, system planning, hardware integration, Raspberry Pi,
+          and other tools in a more practical way.
+        </p>
+
+        <p>
+          I may not always be able to build something completely from memory or without researching first.
+          What I can do is understand a structure, study documentation and examples, test how each part behaves,
+          and gradually connect those pieces until I understand the system better.
+        </p>
+
+        <p>
+          I also learn through hands-on experience. I've worked on smartphones, laptops, computers,
+          and other hardware even without formal repair training. I normally start by examining the problem,
+          researching possible causes, testing solutions, and learning from the result.
+        </p>
+
+        <p>
+          I know there is still a lot I need to improve. That is why I keep building:
+          not to pretend I already know everything, but to gain real experience one project,
+          one problem, and one improvement at a time.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       MINDSET
+  ========================== -->
+
+  <section class="mindset">
+    <div class="section-container">
+
+      <p class="section-label">// mindset</p>
+
+      <div class="mindset-box">
+
+        <blockquote>
+          “I may not know how to build everything yet,
+          but I want to understand
+          <span class="highlight">how everything connects.</span>”
+        </blockquote>
+
+        <p>
+          For me, learning technology isn't only about memorizing code.
+          It's about understanding the problem, exploring possibilities,
+          asking questions, experimenting, making mistakes, and gradually
+          building a clearer picture of how a system works.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       SKILLS
+  ========================== -->
+
+  <section class="skills" id="skills">
+    <div class="section-container">
+
+      <p class="section-label">// what_i_can_work_with</p>
+
+      <h2>Skills & Growing Experience</h2>
+
+      <p class="section-intro">
+        I prefer describing my skills honestly. I am not claiming advanced mastery.
+        These are areas where I understand the basics, have practical exposure,
+        or am actively developing through school work and projects.
+      </p>
+
+      <div class="skill-grid">
+
+        <div class="card">
+          <h3>System Planning</h3>
+          <p>
+            I understand the basic idea of planning how a system should be structured,
+            what major components it needs, and how those parts may communicate.
+          </p>
+          <span class="status">GROWING EXPERIENCE</span>
+        </div>
+
+        <div class="card">
+          <h3>HTML & CSS</h3>
+          <p>
+            I understand the basic structure of websites, common HTML elements,
+            CSS layout, responsive design, styling, and how visual components are organized.
+          </p>
+          <span class="status">FUNDAMENTALS</span>
+        </div>
+
+        <div class="card">
+          <h3>PHP / Backend Logic</h3>
+          <p>
+            I have beginner-level experience reading and working with PHP-based applications
+            and understanding how backend logic connects forms, data, interfaces, and databases.
+          </p>
+          <span class="status">BEGINNER / LEARNING</span>
+        </div>
+
+        <div class="card">
+          <h3>MySQL & Databases</h3>
+          <p>
+            I understand basic tables, records, relationships, inserting and updating data,
+            and how applications retrieve or store information in a database.
+          </p>
+          <span class="status">DEVELOPING</span>
+        </div>
+
+        <div class="card">
+          <h3>Git & GitHub</h3>
+          <p>
+            I have practical experience with repositories, commits, branches,
+            pushing changes, pulling updates, and basic version control workflows.
+          </p>
+          <span class="status">BASIC PRACTICAL EXPERIENCE</span>
+        </div>
+
+        <div class="card">
+          <h3>Hardware Troubleshooting</h3>
+          <p>
+            I have hands-on experience checking and working with phones, laptops,
+            computers, and other devices through self-learning, testing, and research.
+          </p>
+          <span class="status">HANDS-ON EXPERIENCE</span>
+        </div>
+
+        <div class="card">
+          <h3>Hardware + Software Integration</h3>
+          <p>
+            I am learning how physical devices, web applications, databases,
+            RFID, Raspberry Pi, and interfaces can operate as one connected system.
+          </p>
+          <span class="status">ACTIVE LEARNING</span>
+        </div>
+
+        <div class="card">
+          <h3>Machine Learning & Dataset Work</h3>
+          <p>
+            I am still a beginner in machine learning, but I have practical involvement
+            in preparing and organizing dataset-related work for MedBot and exploring
+            how trained models can support system features.
+          </p>
+          <span class="status">BEGINNER / EXPLORING</span>
+        </div>
+
+        <div class="card">
+          <h3>Testing & Troubleshooting</h3>
+          <p>
+            I test features, observe errors, compare expected and actual behavior,
+            research possible causes, and retry changes until I understand the problem better.
+          </p>
+          <span class="status">PRACTICAL WORKFLOW</span>
+        </div>
+
+        <div class="card">
+          <h3>Adaptability</h3>
+          <p>
+            When I encounter an unfamiliar tool or limitation, I research it,
+            adjust the approach, and continue working instead of pretending I already know the answer.
+          </p>
+          <span class="status">CORE STRENGTH</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       MEDBOT
+  ========================== -->
+
+  <section class="project" id="projects">
+    <div class="section-container">
+
+      <p class="section-label">// projects</p>
+
+      <h2>Projects That Helped Me Grow</h2>
+
+      <p class="section-intro">
+        These projects are where most of my practical learning happens.
+        I do not claim that every part was built entirely by me or that I already understand every
+        technology involved. What matters to me is the experience of planning, coding, testing,
+        integrating, and learning from real system problems.
+      </p>
+
+      <div class="project-stack">
+
+        <div class="project-box">
+          <p class="project-tag">CAPSTONE / ASSISTANT PROGRAMMING / PROTOTYPE DEVELOPMENT</p>
+
+          <h3>MedBot</h3>
+
+          <div class="project-role">
+            <span class="pill">Assistant Programmer</span>
+            <span class="pill">Team Support</span>
+            <span class="pill">Backup Development Support</span>
+            <span class="pill">Prototype Builder</span>
+            <span class="pill">System Implementation</span>
+            <span class="pill">Hardware Support</span>
+            <span class="pill">Testing & Integration</span>
+          </div>
+
+          <p>
+            MedBot is a clinic-oriented capstone system that combines a web-based application,
+            patient information, consultation workflows, administrative tools, hardware,
+            and other components into one larger system.
+          </p>
+
+          <p>
+            I serve as an assistant programmer and general support member for MedBot. I help across
+            different parts of the project depending on what the team needs, including coding, testing,
+            implementation, hardware work, and system integration. When the project leader is unavailable,
+            I can continue assigned development and implementation work so the team can keep moving forward.
+          </p>
+
+          <p>
+            I am also one of the people who helps turn the team's ideas into a working physical
+            prototype. The project leader may plan the concept, layout, and how the prototype should look,
+            while I help build, assemble, adjust, and implement that design in the actual prototype.
+            This has helped me gain practical experience connecting software ideas with real hardware.
+          </p>
+
+          <h3>Areas I have worked with or helped develop:</h3>
+
+          <ul>
+            <li>Assistant programming and coding support</li>
+            <li>Helping continue development tasks when the project leader is unavailable</li>
+            <li>Building and assembling the MedBot physical prototype</li>
+            <li>Turning prototype concepts and planned designs into an actual build</li>
+            <li>Hardware setup, adjustment, and troubleshooting</li>
+            <li>Testing features and checking system behavior</li>
+            <li>Supporting patient registration and consultation workflows</li>
+            <li>Helping with database-connected features and backend-to-interface flow</li>
+            <li>RFID and Raspberry Pi integration support</li>
+            <li>Touchscreen and kiosk-oriented implementation</li>
+            <li>Hardware and software integration</li>
+            <li>System testing, debugging, troubleshooting, and improvement</li>
+            <li>General project support wherever additional work is needed</li>
+          </ul>
+
+          <p class="project-note">
+            MedBot is the project that most clearly shows how I contribute to a team. I support
+            different areas when needed, help keep development moving, and work hands-on with the prototype.
+            I may not be the person who designs every idea, but I help turn plans into something the team
+            can actually build, test, improve, and use.
+          </p>
+        </div>
+
+        <div class="project-box">
+          <p class="project-tag">UNIVERSITY PROJECT / RFID / HARDWARE + SOFTWARE</p>
+
+          <h3>Smart Door Lock Using RFID System</h3>
+
+          <div class="project-role">
+            <span class="pill">RFID</span>
+            <span class="pill">Access Control</span>
+            <span class="pill">Hardware Assembly</span>
+            <span class="pill">Prototype Building</span>
+            <span class="pill">Testing</span>
+          </div>
+
+          <p>
+            Another project I worked on was a smart door lock system that uses RFID technology
+            to control access. The goal was to allow authorized users to unlock a door by scanning
+            a registered RFID card or tag instead of using a traditional key.
+          </p>
+
+          <p>
+            This project helped me understand how hardware and software can work together in a
+            simple access-control system. I was involved in assembling the prototype, connecting
+            the RFID components, testing the locking mechanism, and helping make sure the system
+            responds correctly when an authorized or unauthorized RFID card is scanned.
+          </p>
+
+          <h3>Features I worked with or explored:</h3>
+
+          <ul>
+            <li>RFID card and tag scanning</li>
+            <li>Authorized and unauthorized access checking</li>
+            <li>Electronic door locking and unlocking</li>
+            <li>RFID reader integration</li>
+            <li>Hardware wiring and component setup</li>
+            <li>Prototype assembly and physical implementation</li>
+            <li>Testing access-control behavior</li>
+            <li>Troubleshooting hardware and connection issues</li>
+            <li>Basic security and user-access concepts</li>
+            <li>Hardware and software integration</li>
+          </ul>
+
+          <p class="project-note">
+            This project gave me more hands-on experience building a physical prototype and
+            understanding how RFID can be used for access control. It also strengthened my
+            experience in testing, troubleshooting, and connecting electronic components with
+            system logic.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       CURRENTLY LEARNING
+  ========================== -->
+
+  <section class="learning" id="learning">
+    <div class="section-container">
+
+      <p class="section-label">// currently_exploring</p>
+
+      <h2>Things I'm Learning</h2>
+
+      <p class="section-intro">
+        My portfolio is not only a list of what I already know.
+        It is also a record of what I am actively trying to understand better.
+      </p>
+
+      <div class="learning-grid">
+
+        <div class="learning-item">
+          <span>01 / ACTIVE</span>
+          <h3>System Integration</h3>
+          <p>Understanding how applications, databases, APIs, hardware, and other technologies communicate and depend on each other.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>02 / ACTIVE</span>
+          <h3>Web Development</h3>
+          <p>Improving my understanding of HTML, CSS, PHP, backend logic, responsive interfaces, and complete web application structure.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>03 / CONTINUOUS</span>
+          <h3>Databases</h3>
+          <p>Becoming more comfortable with relationships, data organization, queries, updates, validation, and application integration.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>04 / ACTIVE PROJECT</span>
+          <h3>MedBot Architecture</h3>
+          <p>Finding better ways to structure the system and connect its hardware, software, database, synchronization, and user workflows.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>05 / EXPLORING</span>
+          <h3>Machine Learning & Datasets</h3>
+          <p>Learning how data is collected, cleaned, organized, and prepared, and how a model may eventually be connected to a real application.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>06 / ACTIVE</span>
+          <h3>RFID Systems</h3>
+          <p>Learning how RFID cards, tags, and readers work, including basic access-control logic, authorized and unauthorized scanning, hardware connections, testing, and troubleshooting.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>07 / CONTINUOUS</span>
+          <h3>Coding Practice</h3>
+          <p>As one of MedBot's assistant programmers, I continue learning by reading code, supporting development tasks, testing changes, fixing errors, researching unfamiliar parts, and helping the team where needed.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>08 / CONTINUOUS</span>
+          <h3>Hardware</h3>
+          <p>Improving my ability to diagnose, understand, repair, and work with different electronic devices and components.</p>
+        </div>
+
+        <div class="learning-item">
+          <span>09 / ALWAYS</span>
+          <h3>Problem Solving</h3>
+          <p>Learning how to break unfamiliar technical problems into smaller, understandable parts and decide what to try next.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       HOW I LEARN
+  ========================== -->
+
+  <section class="approach" id="approach">
+    <div class="section-container">
+
+      <p class="section-label">// how_i_approach_problems</p>
+
+      <h2>My Approach</h2>
+
+      <p class="section-intro">
+        When I encounter something I do not understand, I try not to jump immediately into random solutions.
+        I want to know what is happening, what I can learn from it, and what the result tells me.
+      </p>
+
+      <div class="approach-list">
+
+        <div class="approach-item">
+          <span class="approach-number">01</span>
+          <div>
+            <h3>Understand the Problem</h3>
+            <p>I first try to identify what is actually happening, what the expected behavior is, and where the problem may be coming from.</p>
+          </div>
+        </div>
+
+        <div class="approach-item">
+          <span class="approach-number">02</span>
+          <div>
+            <h3>Research & Documentation</h3>
+            <p>I look for documentation, examples, explanations, similar problems, and possible approaches before deciding what I should test.</p>
+          </div>
+        </div>
+
+        <div class="approach-item">
+          <span class="approach-number">03</span>
+          <div>
+            <h3>Experiment</h3>
+            <p>I test an idea, observe what changes, compare the result with what I expected, and avoid assuming something is correct just because it runs.</p>
+          </div>
+        </div>
+
+        <div class="approach-item">
+          <span class="approach-number">04</span>
+          <div>
+            <h3>Understand Why</h3>
+            <p>If something works, I want to understand why it worked. If it fails, I want to understand what the failure is telling me.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="outcome-grid">
+        <div class="outcome outcome-success">
+          <h3><span class="highlight">If it works → Improve</span></h3>
+          <p>
+            For me, improvement comes after a solution succeeds and I understand it well enough
+            to make the result cleaner, more reliable, more useful, or easier to maintain.
+          </p>
+        </div>
+
+        <div class="outcome outcome-adapt">
+          <h3><span class="highlight">If it fails or I hit a limit → Adapt</span></h3>
+          <p>
+            Adaptation is different. It means something held the original approach back,
+            so I adjust to the limitation, learn what I was missing, change the plan,
+            and try again with a better understanding.
+          </p>
+        </div>
+      </div>
+
+      <div class="loop-note">
+        <strong>My loop:</strong> if a solution still does not work, I go back to the beginning —
+        understand the problem again, research again, test again, and keep adapting until I learn
+        enough to move forward. If it succeeds, I improve it.
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       CONTACT
+  ========================== -->
+
+  <section class="contact" id="contact">
+    <div class="section-container contact-box">
+
+      <p class="section-label">// contact</p>
+
+      <h2>Let's Connect.</h2>
+
+      <p>
+        I'm open to beginner-level IT opportunities, assistant programming roles,
+        internships, project collaborations, and environments where I can keep learning,
+        contribute through teamwork and hands-on work, and grow through real experience.
+      </p>
+
+      <div class="contact-item">
+        <span>EMAIL</span>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=colasitoprincess22@gmail.com" target="_blank" rel="noopener noreferrer">
+          colasitoprincess22@gmail.com
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <span>PHONE</span>
+        <a href="tel:09073569892">
+          0907 356 9892
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+  <footer>
+    © 2026 Princess Allen F. Colasito • Learning. Building. Supporting. Improving.
+  </footer>
+
+
+  <script>
+    const revealTargets = document.querySelectorAll(
+      '.section-label, section h2, .section-intro, .about-content, .mindset-box, .card, .project-box, .learning-item, .approach-item, .outcome, .loop-note, .contact-item'
+    );
+
+    revealTargets.forEach((el) => el.classList.add('reveal'));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealTargets.forEach((el) => observer.observe(el));
+  </script>
+
+</body>
+</html>
